@@ -1,0 +1,23 @@
+{
+  "name": "instagram-to-shopify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automatically sync Instagram posts to Shopify blog articles (Vercel serverless + cron)",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node api/sync.js",
+    "fmt": "prettier --write ."
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3"
+  }
+}
+

@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "api/sync.js": {
+      "runtime": "nodejs18.x"
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/sync?secret=@CRON_SECRET",
+      "schedule": "*/30 * * * *"
+    }
+  ]
+}
+
